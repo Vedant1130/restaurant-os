@@ -1,0 +1,9 @@
+{
+  "name": "restaurant-os",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=22"
+  }
+}
