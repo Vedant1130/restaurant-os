@@ -100,3 +100,31 @@ Testing:
 ### Pending
 
 - Commit and push M1.2.3.
+
+## M1.2.4 — Membership Model
+
+**Status:** Implemented and tested.
+
+### Completed
+
+- Created Membership Mongoose schema.
+- Added User and Restaurant references.
+- Added five restaurant staff roles.
+- Added all-branch and selected-branch access.
+- Added branch ID validation and duplicate prevention.
+- Added membership invitation and status fields.
+- Added unique user-restaurant index.
+- Added restaurant and branch lookup indexes.
+- Created 12 automated tests.
+
+### Testing
+
+- Membership Model: 12 passed.
+- Branch Model: 9 passed.
+- Restaurant Model: 8 passed.
+- User Model: 7 passed.
+- Total: 36 passed, 0 failed.
+
+### Pending
+
+- Commit and push Membership Model.
