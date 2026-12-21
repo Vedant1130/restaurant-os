@@ -73,3 +73,30 @@ Testing:
 
 - Commit and push Restaurant Model.
 - Implement Branch Model.
+
+## M1.2.3 — Branch Model
+
+**Status:** Implemented and tested.
+
+### Completed
+
+- Created Branch Mongoose schema.
+- Added restaurant reference.
+- Added branch name and code validation.
+- Added address schema.
+- Added timezone and status defaults.
+- Added unique branch code per restaurant index.
+- Added nine automated tests.
+- Replaced deprecated validateSync() calls in User Model tests.
+
+### Testing
+
+- Branch Model: 9 passed.
+- Restaurant Model: 8 passed.
+- User Model: 7 passed.
+- Total: 24 passed, 0 failed.
+- Mongoose deprecation warnings resolved.
+
+### Pending
+
+- Commit and push M1.2.3.
