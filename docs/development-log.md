@@ -128,3 +128,13 @@ Testing:
 ### Pending
 
 - Commit and push Membership Model.
+
+### M1.2.5 — Plan Model
+
+Status: Tests passed; pending Git commit and push.
+
+- Created Plan Mongoose model.
+- Added pricing, feature entitlements and usage limits.
+- Added plan status and unique plan code index.
+- Added automated validation tests.
+- Total backend tests: 46 passed, 0 failed.
