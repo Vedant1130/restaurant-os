@@ -46,3 +46,30 @@ Testing:
 - 7 tests passed.
 - 0 failures.
 - Git staged diff check passed.
+
+## M1.2.2 — Restaurant Model
+
+**Status:** Implemented and tested.
+
+### Completed
+
+- Created Restaurant Mongoose schema.
+- Added restaurant name and slug validation.
+- Added unique slug index.
+- Added supported business types.
+- Added restaurant lifecycle statuses.
+- Added creator reference to User.
+- Enabled automatic timestamps.
+- Created eight automated model tests.
+
+### Testing
+
+- Restaurant Model: 8 tests passed.
+- User Model: 7 tests passed.
+- Combined: 15 tests passed.
+- Zero test failures.
+
+### Pending
+
+- Commit and push Restaurant Model.
+- Implement Branch Model.
