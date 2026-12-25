@@ -138,3 +138,40 @@ Status: Tests passed; pending Git commit and push.
 - Added plan status and unique plan code index.
 - Added automated validation tests.
 - Total backend tests: 46 passed, 0 failed.
+
+## M1.2.6 — Subscription Model
+
+**Status:** Implemented and tested; pending Git commit and push.
+
+### Completed
+
+- Created Subscription Mongoose schema.
+- Added Restaurant and Plan references.
+- Added plan snapshot and billing information.
+- Added monthly and yearly billing cycles.
+- Added subscription lifecycle statuses.
+- Added trial period validation.
+- Added subscription period validation.
+- Added cancellation and renewal fields.
+- Added payment provider references.
+- Added subscription lookup indexes.
+- Added unique provider subscription index.
+- Created 18 automated validation tests.
+
+### Testing
+
+- Subscription Model: 18 passed.
+- Plan Model: 10 passed.
+- Membership Model: 12 passed.
+- Branch Model: 9 passed.
+- Restaurant Model: 8 passed.
+- User Model: 7 passed.
+
+**Total backend tests: 64 passed, 0 failed.**
+
+### Pending
+
+- Review staged changes.
+- Commit Subscription Model.
+- Push changes to GitHub.
+- Verify remote synchronization.
