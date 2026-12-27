@@ -194,3 +194,28 @@ Completed:
 Testing:
 - Department Model: 15 passed.
 - Total backend tests: 96 passed, 0 failed.
+
+
+### M1.2.9 — Preparation Station Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Created Preparation Station Mongoose schema.
+- Added Restaurant and Branch references.
+- Added station name and code validation.
+- Added department assignments.
+- Added duplicate department ID prevention.
+- Added active/inactive status.
+- Added sort order and description defaults.
+- Added unique station code index per branch.
+- Added branch status and sort index.
+- Created 18 automated tests.
+
+#### Testing
+- Preparation Station Model: 18 passed.
+- Existing backend tests: 96 passed.
+- Total: 114 passed, 0 failed.
+
+#### Pending
+- Commit and push Preparation Station Model.
