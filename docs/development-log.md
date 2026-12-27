@@ -175,3 +175,22 @@ Status: Tests passed; pending Git commit and push.
 - Commit Subscription Model.
 - Push changes to GitHub.
 - Verify remote synchronization.
+
+### M1.2.8 — Department Model
+
+Status: Implemented and tested.
+
+Completed:
+- Created Department Mongoose schema.
+- Added Restaurant reference.
+- Added department name and code validation.
+- Added uppercase code normalization.
+- Added active/inactive status.
+- Added sort order and optional description.
+- Added unique restaurant and department code index.
+- Added restaurant status and sort order index.
+- Created 15 automated tests.
+
+Testing:
+- Department Model: 15 passed.
+- Total backend tests: 96 passed, 0 failed.
