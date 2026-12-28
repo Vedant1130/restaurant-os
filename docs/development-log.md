@@ -294,3 +294,31 @@ Testing:
 
 #### Pending
 - Commit and push Category Model.
+
+### M1.2.13 — Menu Item Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Created Menu Item Mongoose schema.
+- Added restaurant and optional branch references.
+- Added category reference.
+- Added multiple department assignments.
+- Added item name and description.
+- Added image asset reference.
+- Added base price in minor currency units.
+- Added currency validation.
+- Added embedded variants with price adjustments.
+- Added modifier group references.
+- Added availability settings.
+- Added active/inactive status.
+- Added category, department and name indexes.
+- Created 44 automated tests.
+
+#### Testing
+- Menu Item Model: 44 passed.
+- Existing backend tests: 174 passed.
+- Total: 218 passed, 0 failed.
+
+#### Pending
+- Commit and push Menu Item Model.
