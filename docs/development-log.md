@@ -269,3 +269,28 @@ Testing:
 - Commit and push QR Code Model.
 - Token generation and hashing service implementation.
 - Cross-tenant and QR scope validation in service layer.
+
+### M1.2.12 — Category Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Created Category Mongoose schema.
+- Added restaurant reference.
+- Added optional branch reference.
+- Added category name and description.
+- Added name trimming and length validation.
+- Added sort order with integer validation.
+- Added active/inactive status.
+- Added unique restaurant-wide category index.
+- Added unique branch-specific category index.
+- Added category status and sort index.
+- Created 21 automated tests.
+
+#### Testing
+- Category Model: 21 passed.
+- Existing backend tests: 153 passed.
+- Total: 174 passed, 0 failed.
+
+#### Pending
+- Commit and push Category Model.
