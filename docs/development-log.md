@@ -244,3 +244,28 @@ Testing:
 
 #### Pending
 - Commit and push Table Model.
+
+### M1.2.11 — QR Code Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Created QR Code Mongoose schema.
+- Added restaurant and branch references.
+- Added optional table and department references.
+- Added QR scope types: full_menu, department, table, counter.
+- Added unique tokenHash field.
+- Added active, inactive and revoked statuses.
+- Added expiration and revocation timestamps.
+- Added QR scope, table and department indexes.
+- Created 24 automated tests.
+
+#### Testing
+- QR Code Model: 24 passed.
+- Existing backend tests: 129 passed.
+- Total: 153 passed, 0 failed.
+
+#### Pending
+- Commit and push QR Code Model.
+- Token generation and hashing service implementation.
+- Cross-tenant and QR scope validation in service layer.
