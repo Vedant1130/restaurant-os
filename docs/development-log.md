@@ -219,3 +219,28 @@ Testing:
 
 #### Pending
 - Commit and push Preparation Station Model.
+
+
+### M1.2.10 — Table Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Created Table Mongoose schema.
+- Added Restaurant and Branch references.
+- Added table number validation and uppercase normalization.
+- Added table name and seating capacity.
+- Added area and internal notes.
+- Added active/inactive status.
+- Added sort order default.
+- Added unique table number index per branch.
+- Added restaurant, branch, status and sort index.
+- Created 15 automated tests.
+
+#### Testing
+- Table Model: 15 passed.
+- Existing backend tests: 114 passed.
+- Total: 129 passed, 0 failed.
+
+#### Pending
+- Commit and push Table Model.
