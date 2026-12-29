@@ -480,3 +480,27 @@ Testing:
 
 #### Pending
 - Commit and push.
+
+### Menu Item Schedule Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Created Menu Item Schedule Mongoose schema.
+- Added restaurant, branch and menu item references.
+- Added schedule name and weekday validation.
+- Added HH:mm time validation.
+- Added overnight schedule support.
+- Added validFrom and validUntil date range validation.
+- Added active/inactive status.
+- Added relevant indexes.
+- Created 44 automated tests.
+
+#### Testing
+- Menu Item Schedule Model: 44 passed.
+- Full backend suite: 433 passed.
+- Failed: 0.
+- Skipped: 0.
+
+#### Pending
+- Commit and push.
