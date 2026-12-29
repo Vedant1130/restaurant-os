@@ -457,3 +457,26 @@ Testing:
 #### Pending
 
 - Commit and push Menu Item Availability Model.
+
+### Menu Item Modifier Pricing Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Added branch-specific modifier option pricing.
+- Added restaurant, branch, menu item, modifier group and option references.
+- Added integer price adjustments in minor currency units.
+- Supports positive, zero and negative price adjustments.
+- Added active/inactive status.
+- Added unique compound index for branch, menu item, group and option.
+- Added supporting lookup indexes.
+- Created 33 automated tests.
+
+#### Testing
+- Model tests: 33 passed.
+- Full backend suite: 389 passed.
+- Failed: 0.
+- Skipped: 0.
+
+#### Pending
+- Commit and push.
