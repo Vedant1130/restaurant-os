@@ -322,3 +322,31 @@ Testing:
 
 #### Pending
 - Commit and push Menu Item Model.
+
+### M1.2.14 — Modifier Group Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Created Modifier Group Mongoose schema.
+- Added restaurant and optional branch references.
+- Added group name and description.
+- Added single and multiple selection types.
+- Added required and optional selection rules.
+- Added minimum and maximum selection validation.
+- Added embedded modifier options.
+- Added price adjustments in minor currency units.
+- Added option-level active/inactive status.
+- Added duplicate option name prevention.
+- Added group active/inactive status.
+- Added sort order.
+- Added restaurant, branch, status and name indexes.
+- Created 49 automated tests.
+
+#### Testing
+- Modifier Group Model: 49 passed.
+- Existing backend tests: 218 passed.
+- Total: 267 passed, 0 failed.
+
+#### Pending
+- Commit and push Modifier Group Model.
