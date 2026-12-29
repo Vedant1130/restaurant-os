@@ -350,3 +350,32 @@ Testing:
 
 #### Pending
 - Commit and push Modifier Group Model.
+
+
+### M1.2.15 — Menu Item Modifier Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Created Menu Item Modifier mapping schema.
+- Added Restaurant, Menu Item and Modifier Group references.
+- Added item-specific selection overrides.
+- Added minimum and maximum selection validation.
+- Added display sorting and active/inactive status.
+- Added unique mapping index.
+- Added restaurant-scoped lookup indexes.
+- Created 31 automated tests.
+
+#### Testing
+- Menu Item Modifier Model: 31 passed.
+- Full backend test suite: 298 passed.
+- Test suites: 15.
+- Failed: 0.
+- Skipped: 0.
+
+#### Notes
+- Mongoose validateSync() deprecation warnings remain.
+- Cross-document ownership validation will be handled in the service layer.
+
+#### Pending
+- Commit and push Menu Item Modifier Model.
