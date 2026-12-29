@@ -428,3 +428,32 @@ Testing:
 #### Pending
 
 - Commit and push Branch Menu Pricing Model.
+
+### M1.2.17 — Menu Item Availability Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+
+- Created Menu Item Availability Mongoose schema.
+- Added Restaurant, Branch, Menu Item and User references.
+- Added available/unavailable status.
+- Added optional unavailability reason.
+- Added temporary unavailability expiry date.
+- Added internal notes.
+- Prevented expiry dates on available items.
+- Added unique branch and menu item index.
+- Added restaurant, branch and menu item lookup indexes.
+- Created 32 automated tests.
+
+#### Testing
+
+- Menu Item Availability Model: 32 passed.
+- Full backend suite: 356 passed.
+- Failed: 0.
+- Skipped: 0.
+- Test suites: 17.
+
+#### Pending
+
+- Commit and push Menu Item Availability Model.
