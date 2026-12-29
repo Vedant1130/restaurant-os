@@ -181,6 +181,7 @@ Status: Tests passed; pending Git commit and push.
 Status: Implemented and tested.
 
 Completed:
+
 - Created Department Mongoose schema.
 - Added Restaurant reference.
 - Added department name and code validation.
@@ -192,15 +193,16 @@ Completed:
 - Created 15 automated tests.
 
 Testing:
+
 - Department Model: 15 passed.
 - Total backend tests: 96 passed, 0 failed.
-
 
 ### M1.2.9 — Preparation Station Model
 
 **Status:** Implemented and tested.
 
 #### Completed
+
 - Created Preparation Station Mongoose schema.
 - Added Restaurant and Branch references.
 - Added station name and code validation.
@@ -213,19 +215,21 @@ Testing:
 - Created 18 automated tests.
 
 #### Testing
+
 - Preparation Station Model: 18 passed.
 - Existing backend tests: 96 passed.
 - Total: 114 passed, 0 failed.
 
 #### Pending
-- Commit and push Preparation Station Model.
 
+- Commit and push Preparation Station Model.
 
 ### M1.2.10 — Table Model
 
 **Status:** Implemented and tested.
 
 #### Completed
+
 - Created Table Mongoose schema.
 - Added Restaurant and Branch references.
 - Added table number validation and uppercase normalization.
@@ -238,11 +242,13 @@ Testing:
 - Created 15 automated tests.
 
 #### Testing
+
 - Table Model: 15 passed.
 - Existing backend tests: 114 passed.
 - Total: 129 passed, 0 failed.
 
 #### Pending
+
 - Commit and push Table Model.
 
 ### M1.2.11 — QR Code Model
@@ -250,6 +256,7 @@ Testing:
 **Status:** Implemented and tested.
 
 #### Completed
+
 - Created QR Code Mongoose schema.
 - Added restaurant and branch references.
 - Added optional table and department references.
@@ -261,11 +268,13 @@ Testing:
 - Created 24 automated tests.
 
 #### Testing
+
 - QR Code Model: 24 passed.
 - Existing backend tests: 129 passed.
 - Total: 153 passed, 0 failed.
 
 #### Pending
+
 - Commit and push QR Code Model.
 - Token generation and hashing service implementation.
 - Cross-tenant and QR scope validation in service layer.
@@ -275,6 +284,7 @@ Testing:
 **Status:** Implemented and tested.
 
 #### Completed
+
 - Created Category Mongoose schema.
 - Added restaurant reference.
 - Added optional branch reference.
@@ -288,11 +298,13 @@ Testing:
 - Created 21 automated tests.
 
 #### Testing
+
 - Category Model: 21 passed.
 - Existing backend tests: 153 passed.
 - Total: 174 passed, 0 failed.
 
 #### Pending
+
 - Commit and push Category Model.
 
 ### M1.2.13 — Menu Item Model
@@ -300,6 +312,7 @@ Testing:
 **Status:** Implemented and tested.
 
 #### Completed
+
 - Created Menu Item Mongoose schema.
 - Added restaurant and optional branch references.
 - Added category reference.
@@ -316,11 +329,13 @@ Testing:
 - Created 44 automated tests.
 
 #### Testing
+
 - Menu Item Model: 44 passed.
 - Existing backend tests: 174 passed.
 - Total: 218 passed, 0 failed.
 
 #### Pending
+
 - Commit and push Menu Item Model.
 
 ### M1.2.14 — Modifier Group Model
@@ -328,6 +343,7 @@ Testing:
 **Status:** Implemented and tested.
 
 #### Completed
+
 - Created Modifier Group Mongoose schema.
 - Added restaurant and optional branch references.
 - Added group name and description.
@@ -344,19 +360,21 @@ Testing:
 - Created 49 automated tests.
 
 #### Testing
+
 - Modifier Group Model: 49 passed.
 - Existing backend tests: 218 passed.
 - Total: 267 passed, 0 failed.
 
 #### Pending
-- Commit and push Modifier Group Model.
 
+- Commit and push Modifier Group Model.
 
 ### M1.2.15 — Menu Item Modifier Model
 
 **Status:** Implemented and tested.
 
 #### Completed
+
 - Created Menu Item Modifier mapping schema.
 - Added Restaurant, Menu Item and Modifier Group references.
 - Added item-specific selection overrides.
@@ -367,6 +385,7 @@ Testing:
 - Created 31 automated tests.
 
 #### Testing
+
 - Menu Item Modifier Model: 31 passed.
 - Full backend test suite: 298 passed.
 - Test suites: 15.
@@ -374,8 +393,38 @@ Testing:
 - Skipped: 0.
 
 #### Notes
+
 - Mongoose validateSync() deprecation warnings remain.
 - Cross-document ownership validation will be handled in the service layer.
 
 #### Pending
+
 - Commit and push Menu Item Modifier Model.
+
+### M1.2.16 — Branch Menu Pricing Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+
+- Created Branch Menu Pricing Mongoose schema.
+- Added Restaurant, Branch and Menu Item references.
+- Added price validation in minor currency units.
+- Allowed zero price for complimentary items.
+- Rejected negative, decimal and unsafe integer prices.
+- Added active/inactive status.
+- Added unique branch and menu item index.
+- Added restaurant, branch and menu item lookup indexes.
+- Created 26 automated tests.
+
+#### Testing
+
+- Branch Menu Pricing Model: 26 passed.
+- Full backend suite: 324 passed.
+- Failed: 0.
+- Skipped: 0.
+- Test suites: 16.
+
+#### Pending
+
+- Commit and push Branch Menu Pricing Model.
