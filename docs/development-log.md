@@ -504,3 +504,29 @@ Testing:
 
 #### Pending
 - Commit and push.
+
+### M1.2.14 — QR Code Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Created QR Code Mongoose schema.
+- Added restaurant and branch references.
+- Supported full_menu, department, table and counter QR types.
+- Added conditional tableId and departmentId validation.
+- Added SHA-256 tokenHash validation and normalization.
+- Added optional expiration date.
+- Added active, inactive and revoked statuses.
+- Added unique token hash index.
+- Added QR lookup indexes.
+- Created 50 automated tests.
+
+#### Testing
+- QR Code Model: 50 passed.
+- Full backend suite: 459 passed.
+- Failed: 0.
+- Skipped: 0.
+- Suites: 19.
+
+#### Pending
+- Commit and push QR Code Model.
