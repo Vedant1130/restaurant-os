@@ -530,3 +530,29 @@ Testing:
 
 #### Pending
 - Commit and push QR Code Model.
+
+### M1.2.12 — Refresh Token Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Created Refresh Token Mongoose schema.
+- Added User reference.
+- Added SHA-256 token hash validation.
+- Added token family tracking.
+- Added expiration and revocation timestamps.
+- Added token replacement reference.
+- Added device and request metadata.
+- Added unique token hash index.
+- Added user session and token family indexes.
+- Added TTL index for expiration.
+- Created 41 automated tests.
+
+#### Testing
+- Refresh Token Model: 41 passed.
+- Full backend test suite: 500 passed.
+- Failed: 0.
+- Skipped: 0.
+
+#### Pending
+- Commit and push Refresh Token Model.
