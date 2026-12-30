@@ -556,3 +556,31 @@ Testing:
 
 #### Pending
 - Commit and push Refresh Token Model.
+
+
+### M1.2.12 — Authentication Foundation: JWT Utility and Refresh Token Model
+
+**Status:** Implemented and tested.
+
+#### Completed
+- Implemented JWT access token signing and verification.
+- Added issuer and audience validation.
+- Added configurable access token expiration.
+- Added JWT secret strength validation.
+- Implemented Refresh Token Mongoose model.
+- Added SHA-256 token hash validation.
+- Added token family tracking and replacement references.
+- Added token revocation and expiration fields.
+- Added session metadata fields.
+
+#### Testing
+- JWT Utility: 18 passed.
+- Refresh Token Model: 41 passed.
+- Full backend test suite: 518 passed, 0 failed.
+- Total test suites: 21.
+
+#### Notes
+- Mongoose validateSync() deprecation warnings remain to be addressed.
+
+#### Pending
+- Authentication service and controller implementation.
